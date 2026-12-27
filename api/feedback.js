@@ -246,7 +246,7 @@ export default async function handler(req, res) {
     "╚═══━━━─── • ───━━━═══╝\n" +
     "🏆PUBG GLOBAL🏆\n" +
     "🔥 AUTO FEEDBACK 🔥\n" +
-    "🦠 Bahan: VIP FREE 1-DAY\n" +
+    "🦠 Bahan: VIP MODE\n" +
     htmlEscape(pubgDisplay) +
     "\n" +
     "🎮 Season: " +
